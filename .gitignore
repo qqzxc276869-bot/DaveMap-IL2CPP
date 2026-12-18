@@ -1,0 +1,15 @@
+/build/
+/artifacts/
+/.local/
+.vs/
+bin/
+obj/
+*.user
+*.dll
+*.exe
+*.zip
+*.sav
+*.log
+*.pdb
+*.cfg
+*.ini
